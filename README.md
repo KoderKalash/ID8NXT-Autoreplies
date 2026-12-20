@@ -23,6 +23,16 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
+## Share a live demo
+
+This app is ready for Streamlit Community Cloud: it loads the included synthetic sample directly, so it does not depend on local output files or secrets. After pushing the latest commit to GitHub, create an app in Streamlit Community Cloud and select:
+
+- Repository: `KoderKalash/ID8NXT-Autoreplies`
+- Branch: `main`
+- Main file path: `app.py`
+
+The deployment page will provide a public `streamlit.app` URL to share. Do not add any secrets for this demo.
+
 ## Test
 
 ```powershell
