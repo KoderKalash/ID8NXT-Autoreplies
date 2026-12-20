@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+credentials.json
+.venv/
+__pycache__/
+.pytest_cache/
+outputs/*.csv
+outputs/*.json
+!outputs/.gitkeep
